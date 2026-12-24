@@ -7,7 +7,12 @@
 <script>
 
 const logout = async (e) => {
-//Include the code for logout here.
+  let logout_url = "/djangoapp/logout";
+  await fetch(logout_url, {
+    method: "GET",
+  });
+  sessionStorage.removeItem("username");
+  window.location.href = "/";
 };
 
 let checkSession = ()=>{
