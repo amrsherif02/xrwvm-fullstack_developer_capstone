@@ -1,0 +1,2 @@
+curl -X GET "https://sentianalyzer.2ir4fouf2fhr.us-south.codeengine.appdomain.cloud/analyze/Fantastic%20services"
+{"sentiment": "positive"}
